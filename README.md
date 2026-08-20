@@ -334,7 +334,7 @@ Once enabled, display it with:
 | 💼 LinkedIn | [linkedin.com/in/zaid-husain](https://www.linkedin.com/in/zaid-husain/) |
 | 💻 GitHub | [github.com/zaid-husain](https://github.com/zaid-husain) |
 | 📧 Email | [zaidquazi412@gmail.com](mailto:zaidquazi412@gmail.com) |
-| 🟧 LeetCode | [leetcode.com/u/zaidHusain19\_](https://leetcode.com/u/zaidhusain19/) |
+| 🟧 LeetCode | [leetcode.com/u/zaidhusain19\](https://leetcode.com/u/zaidhusain19/) |
 
 <br>
 
