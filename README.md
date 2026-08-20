@@ -124,7 +124,7 @@ Real-Time Chat &      Hyperlocal Community    Modern Full Stack
 
 ---
 
-### 🌍 ZashHub — Discover Your City. Connect Locally.
+### 🌍 ZasHub — Discover Your City. Connect Locally.
 
 > A modern hyperlocal community platform where people discover places, businesses, jobs, local services, events and connect with their hometown community.
 
@@ -134,7 +134,7 @@ Real-Time Chat &      Hyperlocal Community    Modern Full Stack
 
 **🛠 Stack:** `Next.js 15` `React 19` `TypeScript` `Tailwind CSS` `Framer Motion` `Node.js` `Express.js` `Socket.IO` `MongoDB Atlas` `Cloudinary` `Vercel`
 
-🌐 **Live → [zashhub.vercel.app](https://zashhub.vercel.app)**
+🌐 **Live → [zashub.vercel.app](https://zashub.vercel.app)**
 
 ---
 
@@ -147,6 +147,9 @@ Real-Time Chat &      Hyperlocal Community    Modern Full Stack
 `🔐 Authentication` `👤 User Management` `📊 Dashboard` `📈 Analytics` `⚡ Performance Optimized` `☁ Cloud Database` `📱 Responsive UI` `🔒 Secure APIs` `🌍 Production Ready` `🚀 Modern Architecture`
 
 **🛠 Stack:** `React` `TypeScript` `Node.js` `Express.js` `PostgreSQL` `Supabase` `Tailwind CSS` `Vercel`
+
+🌐 **Live → [zashio.vercel.app](https://zashio.vercel.app)**
+
 
 ---
 
