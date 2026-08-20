@@ -103,8 +103,8 @@ Real-Time Chat &      Hyperlocal Community    Modern Full Stack
 | Product | Category | Status | Live |
 |---------|----------|--------|------|
 | 💬 **Zashly** | Real-Time Chat & Social Platform | 🚀 Active Development | [zashly.vercel.app](https://zashly.vercel.app) |
-| 🌍 **ZashHub** | Hyperlocal Community Platform | 🚀 Active Development | [zashhub.vercel.app](https://zashhub.vercel.app) |
-| ⚡ **ZashIO** | Modern Full Stack Platform | 🚀 Active Development | Coming Soon |
+| 🌍 **ZasHub** | Hyperlocal Community Platform | 🚀 Active Development | [zashub.vercel.app](https://zashhub.vercel.app) |
+| ⚡ **ZashIO** | Modern Full Stack Platform | 🚀 Active Development | [zashio.vercel.app](https://zashio.vercel.app) |
 
 </div>
 
