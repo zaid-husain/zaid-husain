@@ -86,7 +86,7 @@ I specialize in developing modern web applications using the **MERN Stack**, des
         ┌──────────────────────┼──────────────────────┐
         │                      │                      │
         ▼                      ▼                      ▼
-    💬 Zashly             🌍 ZashHub             ⚡ ZashIO
+    💬 Zashly             🌍 ZasHub             ⚡ ZashIO
 
 Real-Time Chat &      Hyperlocal Community    Modern Full Stack
  Social Platform          Platform               Platform
