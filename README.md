@@ -2,23 +2,19 @@
 
 # 👋 Hi, I'm **Zaid Husain**
 
-### Full Stack Software Engineer • MERN Stack Developer • Computer Science Engineer
-
 <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3500&pause=1000&center=true&vCenter=true&width=700&lines=Building+Scalable+Web+Applications;Full+Stack+MERN+Developer;Backend+%26+API+Engineering;Always+Learning+Modern+Technologies;Open+Source+Enthusiast" alt="Typing SVG" />
 
 <p>Building modern, scalable and production-ready web applications with a strong focus on performance, clean architecture and user experience.</p>
 
-<p>
-<a href="https://zaidhusain.me"><img src="https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/zaid-husain/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/></a>
-<a href="mailto:zaidquazi412@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://github.com/zaid-husain"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/></a>
-<a href="https://www.instagram.com/zaidquazi19__/"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-<a href="https://leetcode.com/u/zaidhusain19/"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
+<p align="center">
+  <a href="https://zaidhusain.me"><img src="https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/zaid-husain/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/></a>
+  <a href="mailto:zaidquazi412@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://github.com/zaid-husain"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/></a>
+  <a href="https://www.instagram.com/zaidquazi19__/"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
+  <a href="https://leetcode.com/u/zaidhusain19/"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
+  <img src="https://komarev.com/ghpvc/?username=zaid-husain&style=for-the-badge&color=0e75b6"/>
 </p>
-
-<img src="https://komarev.com/ghpvc/?username=zaid-husain&style=for-the-badge&color=0e75b6" />
-
 </div>
 
 ---
