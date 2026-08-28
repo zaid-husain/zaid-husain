@@ -9,10 +9,11 @@
 <p>Building modern, scalable and production-ready web applications with a strong focus on performance, clean architecture and user experience.</p>
 
 <p>
-<a href="https://zaidhusain.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+<a href="https://zaidhusain.me"><img src="https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 <a href="https://www.linkedin.com/in/zaid-husain/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/></a>
 <a href="mailto:zaidquazi412@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <a href="https://github.com/zaid-husain"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/></a>
+<a href="https://www.instagram.com/zaidquazi19__/"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
 <a href="https://leetcode.com/u/zaidhusain19/"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
 </p>
 
@@ -102,9 +103,9 @@ Real-Time Chat &      Hyperlocal Community    Modern Full Stack
 
 | Product | Category | Status | Live |
 |---------|----------|--------|------|
-| 💬 **Zashly** | Real-Time Chat & Social Platform | 🚀 Active Development | [zashly.vercel.app](https://zashly.vercel.app) |
-| 🌍 **ZasHub** | Hyperlocal Community Platform | 🚀 Active Development | [zashub.vercel.app](https://zashhub.vercel.app) |
-| ⚡ **ZashIO** | Modern Full Stack Platform | 🚀 Active Development | [zashio.vercel.app](https://zashio.vercel.app) |
+| 💬 **ZasHly** | Real-Time Chat & Social Platform | 🚀 Active Development | [zashly.vercel.app](https://zashly.vercel.app) |
+| 🌍 **ZasHub** | Hyperlocal Community Platform | 🚀 Active Development | [zashub.vercel.app](https://zashub.vercel.app) |
+| ⚡ **ZasHio** | Modern Full Stack Platform | 🚀 Active Development | [zashio.vercel.app](https://zashio.vercel.app) |
 
 </div>
 
@@ -330,10 +331,11 @@ Once enabled, display it with:
 
 | Platform | Link |
 |----------|------|
-| 🌐 Portfolio | [zaidhusain.vercel.app](https://zaidhusain.vercel.app) |
+| 🌐 Portfolio | [zaidhusain.me](https://zaidhusain.me) |
 | 💼 LinkedIn | [linkedin.com/in/zaid-husain](https://www.linkedin.com/in/zaid-husain/) |
 | 💻 GitHub | [github.com/zaid-husain](https://github.com/zaid-husain) |
 | 📧 Email | [zaidquazi412@gmail.com](mailto:zaidquazi412@gmail.com) |
+| 📷 Instagram | [instagram.com/zaidquazi19__](https://www.instagram.com/zaidquazi19__/) |
 | 🟧 LeetCode | [leetcode.com/u/zaidhusain19](https://leetcode.com/u/zaidhusain19/) |
 
 <br>
@@ -342,6 +344,7 @@ Once enabled, display it with:
 <a href="https://www.linkedin.com/in/zaid-husain/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/></a>
 <a href="mailto:zaidquazi412@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <a href="https://github.com/zaid-husain"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/></a>
+<a href="https://www.instagram.com/zaidquazi19__/"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
 <a href="https://leetcode.com/u/zaidhusain19/"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
 
 </div>
